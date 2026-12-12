@@ -1,86 +1,58 @@
 <div align="center">
 
-# Vijay Kumar (`Vijay-Ky`)
+# Vijay Kumar
 
-**Senior Backend & AI Systems Engineer · Java 21+ · Spring Boot 3 · .NET 10 · Cloud-Native & Agentic AI**
+**Backend & Distributed Systems Engineer · Cloud-Native · AI Developer Tooling**
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-Vijay--Ky-181717?style=for-the-badge&logo=github)](https://github.com/Vijay-Ky)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
-[![Profile Views](https://komarev.com/ghpvc/?username=Vijay-Ky&color=blueviolet&style=for-the-badge)](https://github.com/Vijay-Ky)
+[![GitHub](https://img.shields.io/badge/GitHub-Vijay--Ky-181717?style=flat-square&logo=github)](https://github.com/Vijay-Ky)
+[![Profile Views](https://komarev.com/ghpvc/?username=Vijay-Ky&color=0e75b6&style=flat-square)](https://github.com/Vijay-Ky)
 
 </div>
 
 ---
 
-## About Me
+### About
 
-I design and build **high-throughput backend systems**, **cloud-native microservices**, and **AI developer tools**.  
-Currently focused on **Java 21+ (Virtual Threads)**, **Spring Boot 3**, **Event-Driven Architectures (Kafka)**, **.NET 10 desktop utilities**, and **Agentic AI workflows (Gemini & MCP)**.
+I architect **scalable backend services**, **event-driven pipelines**, and **developer productivity tools**.
 
----
-
-## Latest Tech Stack
-
-### Languages & Runtimes
-![Java 21+](https://img.shields.io/badge/Java_21+-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C# / .NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-### Backend, APIs & Microservices
-![Spring Boot 3](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security 6](https://img.shields.io/badge/Spring_Security_6-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=google&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![WPF](https://img.shields.io/badge/Windows_WPF-0078D4?style=flat-square&logo=windows&logoColor=white)
-
-### Data, Caching & Messaging
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-### Cloud, DevOps & Observability
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-
-### AI & Agentic Engineering
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-111111?style=flat-square)
-![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=flat-square&logo=spring&logoColor=white)
+- 🔭 **Building:** [**Gemini Pulse**](https://github.com/Vijay-Ky/gemini-pulse) — native Windows & macOS desktop monitor for Google Gemini / Antigravity usage limits.
+- 📚 **Maintaining:** [**Java Interview Preparation Resources**](https://github.com/Vijay-Ky/Java-Interview-Preparation-Resources) (`99+ ★`) and a curated series of backend & system design playbooks.
+- ⚙️ **Core Stack:** Java 21+ · Spring Boot 3 · .NET 10 · PostgreSQL · Redis · Apache Kafka · Kubernetes · Docker · OpenTelemetry.
+- 🤖 **Exploring:** Agentic AI workflows, Model Context Protocol (MCP), and Spring AI.
 
 ---
 
-## Featured Open Source & Engineering Playbooks
+### Featured Software
 
-| Repository | Description | Focus |
+| Project | Stack | Description |
 | :--- | :--- | :--- |
-| [**Java-Interview-Preparation-Resources**](https://github.com/Vijay-Ky/Java-Interview-Preparation-Resources) | 29+ curated PDFs, eBooks & searchable Markdown guides for Java, Spring Boot 3, Concurrency & System Design | `Java` `Spring Boot` `DSA` |
-| [**gemini-pulse**](https://github.com/Vijay-Ky/gemini-pulse) | Native Windows & macOS desktop status bar for live Google Gemini / Antigravity 5-hour & weekly quota | `C#` `.NET 10` `WPF` `macOS` |
-| [**System-Design-Interview-Playbook**](https://github.com/Vijay-Ky/System-Design-Interview-Playbook) | End-to-end System Design case studies: URL Shortener, Rate Limiter, Chat, Notifications & Kafka | `System Design` `Architecture` |
-| [**Spring-Boot-Microservices-Playbook**](https://github.com/Vijay-Ky/Spring-Boot-Microservices-Playbook) | Production patterns for Spring Boot 3, Spring Security 6, Resilience4j, Docker, K8s & OpenTelemetry | `Spring Boot 3` `Microservices` |
-| [**DSA-Patterns-Java**](https://github.com/Vijay-Ky/DSA-Patterns-Java) | Pattern-based DSA templates in Java with time & space complexity tables | `DSA` `Algorithms` `Java` |
-| [**SQL-and-Database-Interview-Guide**](https://github.com/Vijay-Ky/SQL-and-Database-Interview-Guide) | PostgreSQL & MySQL joins, window functions, B-Tree indexing, `EXPLAIN` tuning & ACID levels | `SQL` `PostgreSQL` `MySQL` |
-| [**Kubernetes-Production-Playbook**](https://github.com/Vijay-Ky/Kubernetes-Production-Playbook) | Production K8s: Pods, Deployments, HPA, Ingress, Probes, RBAC & troubleshooting | `Kubernetes` `DevOps` |
-| [**Docker-and-Containers-Cheat-Sheet**](https://github.com/Vijay-Ky/Docker-and-Containers-Cheat-Sheet) | Multi-stage builds, Docker Compose, networking, volumes & security | `Docker` `Containers` |
-| [**Apache-Kafka-Event-Driven-Guide**](https://github.com/Vijay-Ky/Apache-Kafka-Event-Driven-Guide) | Partitions, consumer groups, Transactional Outbox, DLQ & Spring Kafka | `Kafka` `Event-Driven` |
-| [**Redis-Caching-and-Patterns**](https://github.com/Vijay-Ky/Redis-Caching-and-Patterns) | Cache-Aside, distributed locks, rate limiting & memory optimization | `Redis` `Caching` |
-| [**AI-Developer-Workflows**](https://github.com/Vijay-Ky/AI-Developer-Workflows) | MCP servers, agent rules & prompt workflows for Antigravity & Gemini | `AI Agents` `MCP` `Gemini` |
+| [**gemini-pulse**](https://github.com/Vijay-Ky/gemini-pulse) | `C#` `.NET 10` `WPF` `Python` | Native floating desktop status bar for live Google Gemini / Antigravity 5-hour & weekly quota tracking. |
+| [**doctorjava-lms**](https://github.com/Vijay-Ky/doctorjava-lms) | `Java` `Spring Boot` `Next.js` `Docker` | Full-stack Learning Management System with coding modules and production containerization. |
 
 ---
 
-## GitHub Analytics
+### Engineering Playbooks & Guides
+
+| Guide | Focus Areas |
+| :--- | :--- |
+| [**Java-Interview-Preparation-Resources**](https://github.com/Vijay-Ky/Java-Interview-Preparation-Resources) | Core Java, Java 21+ Virtual Threads, Spring Boot 3, Concurrency, Collections & System Design (`99+ ★`) |
+| [**System-Design-Interview-Playbook**](https://github.com/Vijay-Ky/System-Design-Interview-Playbook) | URL Shortener, Distributed Rate Limiter, Real-Time Chat, Notification Service & Kafka Pipelines |
+| [**Spring-Boot-Microservices-Playbook**](https://github.com/Vijay-Ky/Spring-Boot-Microservices-Playbook) | Spring Boot 3, Spring Security 6, Resilience4j, Docker, Kubernetes & OpenTelemetry |
+| [**DSA-Patterns-Java**](https://github.com/Vijay-Ky/DSA-Patterns-Java) | Sliding Window, Two Pointers, Binary Search, BFS/DFS, DP & Complexity Reference |
+| [**SQL-and-Database-Interview-Guide**](https://github.com/Vijay-Ky/SQL-and-Database-Interview-Guide) | Window Functions, B-Tree Indexing, `EXPLAIN ANALYZE` Tuning & ACID Isolation Levels |
+| [**Kubernetes-Production-Playbook**](https://github.com/Vijay-Ky/Kubernetes-Production-Playbook) | Pods, Deployments, HPA, Ingress, Liveness/Readiness Probes & RBAC |
+| [**Docker-and-Containers-Cheat-Sheet**](https://github.com/Vijay-Ky/Docker-and-Containers-Cheat-Sheet) | Multi-Stage Builds, Docker Compose, Networking, Volumes & Container Security |
+| [**Apache-Kafka-Event-Driven-Guide**](https://github.com/Vijay-Ky/Apache-Kafka-Event-Driven-Guide) | Partitions, Consumer Groups, Transactional Outbox, DLQ & Spring Kafka |
+| [**Redis-Caching-and-Patterns**](https://github.com/Vijay-Ky/Redis-Caching-and-Patterns) | Cache-Aside, Distributed Locks, Rate Limiting & Memory Optimization |
+| [**AI-Developer-Workflows**](https://github.com/Vijay-Ky/AI-Developer-Workflows) | MCP Servers, Agent Rules & Prompt Engineering for Gemini & Antigravity |
+
+---
+
+### GitHub Activity
 
 <div align="center">
 
-![Vijay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vijay-Ky&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-Ky&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Vijay-Ky&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-Ky&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" height="165" />
 
 </div>
