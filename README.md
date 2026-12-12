@@ -77,3 +77,21 @@
 <sub>Crafted with Neo-Frosted White Glass • Pure SVG + CSS/SMIL GSAP-spring physics • Zero JavaScript required</sub>
 
 </div>
+
+---
+
+## Featured Open Source & Engineering Playbooks
+
+| Repository | Description | Focus |
+| :--- | :--- | :--- |
+| [**Java-Interview-Preparation-Resources**](https://github.com/Vijay-Ky/Java-Interview-Preparation-Resources) | 29+ curated PDFs, eBooks & searchable Markdown guides for Java, Spring Boot 3, Concurrency & System Design | Java Spring Boot DSA |
+| [**gemini-pulse**](https://github.com/Vijay-Ky/gemini-pulse) | Native Windows & macOS desktop status bar for live Google Gemini / Antigravity 5-hour & weekly quota | C# .NET 10 WPF macOS |
+| [**System-Design-Interview-Playbook**](https://github.com/Vijay-Ky/System-Design-Interview-Playbook) | End-to-end System Design case studies: URL Shortener, Rate Limiter, Chat, Notifications & Kafka | System Design Architecture |
+| [**Spring-Boot-Microservices-Playbook**](https://github.com/Vijay-Ky/Spring-Boot-Microservices-Playbook) | Production patterns for Spring Boot 3, Spring Security 6, Resilience4j, Docker, K8s & OpenTelemetry | Spring Boot 3 Microservices |
+| [**DSA-Patterns-Java**](https://github.com/Vijay-Ky/DSA-Patterns-Java) | Pattern-based DSA templates in Java with time & space complexity tables | DSA Algorithms Java |
+| [**SQL-and-Database-Interview-Guide**](https://github.com/Vijay-Ky/SQL-and-Database-Interview-Guide) | PostgreSQL & MySQL joins, window functions, B-Tree indexing, EXPLAIN tuning & ACID levels | SQL PostgreSQL MySQL |
+| [**Kubernetes-Production-Playbook**](https://github.com/Vijay-Ky/Kubernetes-Production-Playbook) | Production K8s: Pods, Deployments, HPA, Ingress, Probes, RBAC & troubleshooting | Kubernetes DevOps |
+| [**Docker-and-Containers-Cheat-Sheet**](https://github.com/Vijay-Ky/Docker-and-Containers-Cheat-Sheet) | Multi-stage builds, Docker Compose, networking, volumes & security | Docker Containers |
+| [**Apache-Kafka-Event-Driven-Guide**](https://github.com/Vijay-Ky/Apache-Kafka-Event-Driven-Guide) | Partitions, consumer groups, Transactional Outbox, DLQ & Spring Kafka | Kafka Event-Driven |
+| [**Redis-Caching-and-Patterns**](https://github.com/Vijay-Ky/Redis-Caching-and-Patterns) | Cache-Aside, distributed locks, rate limiting & memory optimization | Redis Caching |
+| [**AI-Developer-Workflows**](https://github.com/Vijay-Ky/AI-Developer-Workflows) | MCP servers, agent rules & prompt workflows for Antigravity & Gemini | AI Agents MCP Gemini |
