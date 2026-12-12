@@ -63,16 +63,33 @@
 
 ---
 
+### Core Engineering Focus
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>⚡ Backend &amp; Concurrency</h4>
+      <p>Java 21+ Virtual Threads, Spring Boot 3, Spring Security 6, .NET 10, gRPC &amp; high-throughput REST APIs.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🌐 Distributed Systems</h4>
+      <p>Apache Kafka, Transactional Outbox, Redis caching, PostgreSQL indexing &amp; Saga orchestration.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>☁️ Cloud &amp; Agentic AI</h4>
+      <p>Kubernetes, Docker, Terraform, OpenTelemetry, Google Gemini &amp; Model Context Protocol (MCP).</p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ### GitHub Analytics
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Vijay-Ky&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" height="165" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vijay-Ky&theme=tokyonight&hide_border=true&background=0f172a" height="165" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vijay-Ky&theme=tokyo-night&hide_border=true&bg_color=0f172a&area=true" width="100%" />
 
 </div>
 
