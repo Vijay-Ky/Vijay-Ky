@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Gradient Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:312e81&height=180&section=header&text=Vijay%20Kumar&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Distributed%20Systems%20Engineer%20%E2%80%A2%20AI%20Developer%20Tooling&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<!-- Local SVG Header (never breaks) -->
+<img src="./header.svg" alt="Vijay Kumar K Y — Backend &amp; Distributed Systems Engineer" width="100%" />
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/Vijay-Ky">
@@ -76,4 +76,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:1e1b4b,100:0f172a&height=90&section=footer" width="100%" />
+<img src="./footer.svg" alt="Vijay Kumar K Y" width="100%" />

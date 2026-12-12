@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70">
+  <defs>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="70" rx="10" fill="url(#fGrad)"/>
+  <text x="600" y="41" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="14" fill="#94a3b8">Vijay Kumar K Y • Building Scalable Systems &amp; AI Developer Tools</text>
+</svg>

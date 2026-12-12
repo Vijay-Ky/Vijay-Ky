@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="200" rx="14" fill="url(#bgGrad)"/>
+  <path d="M0,155 C280,195 520,120 840,165 C1020,190 1120,150 1200,160 L1200,200 L0,200 Z" fill="#ffffff" fill-opacity="0.05"/>
+  <text x="600" y="92" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" fill="#ffffff" letter-spacing="0.5">Vijay Kumar K Y</text>
+  <rect x="460" y="108" width="280" height="3" rx="1.5" fill="url(#accentGrad)"/>
+  <text x="600" y="140" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">Backend &amp; Distributed Systems Engineer • AI Developer Tooling</text>
+</svg>
