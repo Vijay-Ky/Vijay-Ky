@@ -94,3 +94,11 @@
 </div>
 
 <img src="./footer.svg" alt="Vijay Kumar K Y" width="100%" />
+
+### Cloud, DevOps & Architecture Guides
+
+- [**AWS-Solutions-Architect-Notes**](https://github.com/Vijay-Ky/AWS-Solutions-Architect-Notes) · [**Terraform-Infrastructure-Patterns**](https://github.com/Vijay-Ky/Terraform-Infrastructure-Patterns) · [**Observability-OpenTelemetry-Guide**](https://github.com/Vijay-Ky/Observability-OpenTelemetry-Guide)
+- [**CI-CD-GitHub-Actions-Templates**](https://github.com/Vijay-Ky/CI-CD-GitHub-Actions-Templates) · [**Linux-Commands-for-Developers**](https://github.com/Vijay-Ky/Linux-Commands-for-Developers) · [**Git-and-GitHub-Workflows-Guide**](https://github.com/Vijay-Ky/Git-and-GitHub-Workflows-Guide)
+- [**Java-21-Virtual-Threads-Guide**](https://github.com/Vijay-Ky/Java-21-Virtual-Threads-Guide) · [**Spring-Security-6-JWT-OAuth2**](https://github.com/Vijay-Ky/Spring-Security-6-JWT-OAuth2) · [**PostgreSQL-Performance-Tuning**](https://github.com/Vijay-Ky/PostgreSQL-Performance-Tuning)
+- [**REST-API-Design-Best-Practices**](https://github.com/Vijay-Ky/REST-API-Design-Best-Practices) · [**GraphQL-and-gRPC-Playbook**](https://github.com/Vijay-Ky/GraphQL-and-gRPC-Playbook) · [**Distributed-Systems-Cheatsheet**](https://github.com/Vijay-Ky/Distributed-Systems-Cheatsheet)
+- [**Clean-Code-and-SOLID-Java**](https://github.com/Vijay-Ky/Clean-Code-and-SOLID-Java) · [**Design-Patterns-in-Java-Guide**](https://github.com/Vijay-Ky/Design-Patterns-in-Java-Guide) · [**Backend-Developer-Roadmap-2026**](https://github.com/Vijay-Ky/Backend-Developer-Roadmap-2026) · [**Tech-Interview-Behavioral-Guide**](https://github.com/Vijay-Ky/Tech-Interview-Behavioral-Guide)
