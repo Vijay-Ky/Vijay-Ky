@@ -10,6 +10,11 @@
 
 <br/>
 
+<!-- Live & Total Visitor Indicator -->
+<img src="https://vijay-ky-visitors-vijay-kys-projects.vercel.app/api/visitors" alt="Live and Total Visitors" />
+
+<br/>
+
 [![Profile Views](https://komarev.com/ghpvc/?username=Vijay-Ky&color=6366f1&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Vijay-Ky)
 [![GitHub Followers](https://img.shields.io/github/followers/Vijay-Ky?label=Followers&style=for-the-badge&color=0ea5e9&logo=github)](https://github.com/Vijay-Ky?tab=followers)
 
