@@ -43,18 +43,19 @@ async function trackVisitor(visitorId, windowSeconds) {
 
   if (redisUrl && redisToken) {
     try {
-      const [total] = await Promise.all([
+      const [total, zaddResult] = await Promise.all([
         upstashCommand(redisUrl, redisToken, ["INCR", "vijay_ky:total_visitors"]),
         upstashCommand(redisUrl, redisToken, ["ZADD", "vijay_ky:live_visitors", now, visitorId]),
         upstashCommand(redisUrl, redisToken, ["ZREMRANGEBYSCORE", "vijay_ky:live_visitors", 0, cutoff]),
       ]);
       const live = await upstashCommand(redisUrl, redisToken, ["ZCARD", "vijay_ky:live_visitors"]);
-      return { live: Number(live) || 1, total: Number(total) || 1 };
+      return { live: Number(live) || 1, total: Number(total) || 1, isNew: Number(zaddResult) === 1 };
     } catch {
       // Fall back to in-memory if Redis is temporarily unreachable
     }
   }
 
+  const isNew = !memoryStore.live.has(visitorId);
   memoryStore.total += 1;
   memoryStore.live.set(visitorId, now);
   for (const [id, ts] of memoryStore.live.entries()) {
@@ -63,6 +64,7 @@ async function trackVisitor(visitorId, windowSeconds) {
   return {
     live: memoryStore.live.size,
     total: memoryStore.total,
+    isNew,
   };
 }
 
@@ -70,14 +72,22 @@ function formatNumber(num) {
   return new Intl.NumberFormat("en-US").format(num);
 }
 
-function renderCombinedSvg(live, total) {
+function renderCombinedSvg(live, total, isNew) {
   const liveText = `${formatNumber(live)} LIVE`;
   const totalText = `${formatNumber(total)} TOTAL`;
 
   const liveWidth = Math.max(88, liveText.length * 8 + 34);
   const totalWidth = Math.max(106, totalText.length * 8 + 30);
+  const plusWidth = isNew ? 34 : 0;
   const gap = 8;
-  const totalSvgWidth = liveWidth + gap + totalWidth;
+  const totalSvgWidth = liveWidth + gap + totalWidth + (isNew ? gap + plusWidth : 0);
+
+  const plusPill = isNew
+    ? `<g transform="translate(${liveWidth + gap + totalWidth + gap}, 0)">
+    <rect x="0.5" y="0.5" width="${plusWidth - 1}" height="27" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+    <text x="${plusWidth / 2}" y="18" text-anchor="middle" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">+1</text>
+  </g>`
+    : "";
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalSvgWidth}" height="28" viewBox="0 0 ${totalSvgWidth} 28" role="img" aria-label="Live visitors: ${live}, Total visitors: ${total}">
   <defs>
@@ -103,6 +113,7 @@ function renderCombinedSvg(live, total) {
     <rect x="0.5" y="0.5" width="${totalWidth - 1}" height="27" rx="6" fill="url(#totalBg)" stroke="#818cf8" stroke-width="1"/>
     <text x="${totalWidth / 2}" y="18" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.5">${totalText}</text>
   </g>
+  ${plusPill}
 </svg>`;
 }
 
@@ -130,7 +141,7 @@ module.exports = async function handler(req, res) {
   const type = (req.query?.type || "combined").toLowerCase();
   const windowSeconds = Math.min(Math.max(Number(req.query?.window) || 300, 30), 3600);
 
-  const { live, total } = await trackVisitor(visitorId, windowSeconds);
+  const { live, total, isNew } = await trackVisitor(visitorId, windowSeconds);
 
   let svg;
   if (type === "live") {
@@ -138,7 +149,7 @@ module.exports = async function handler(req, res) {
   } else if (type === "total") {
     svg = renderSingleSvg("TOTAL", total, "#6366f1");
   } else {
-    svg = renderCombinedSvg(live, total);
+    svg = renderCombinedSvg(live, total, isNew);
   }
 
   res.setHeader("Content-Type", "image/svg+xml; charset=utf-8");
